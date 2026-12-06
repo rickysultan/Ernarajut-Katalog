@@ -1,4 +1,4 @@
-# Katalog Rockster Wear (Vue 3 + Supabase)
+# Ernarajut Katalog (Vue 3 + Supabase)
 
 <!-- ★ Judul README. Teks judul/bio katalog ada di: admin (Edit profil), js/components/ProfileHeader.js (title(), bio()),
      js/components/AdminDashboard.js (nama di header admin), index.html (<title> tab browser), sql/schema.sql (data awal). -->
